@@ -1,4 +1,4 @@
-# Mr Loh — new portfolio (test build)
+# Mr Loh  new portfolio 
 
 A second portfolio design for Mr. Loh (@not.mr.loh), built in this folder only. The previous site in `../not-mr-loh/` is untouched.
 
